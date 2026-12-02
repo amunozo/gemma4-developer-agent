@@ -1,0 +1,11 @@
+name: checker_agent
+description: Runs the dec3 check script; calls submit_patch when it prints SUBMIT NOW, otherwise repeats its RETRY line.
+model: gemma-4-e4b-it-qat-w4a16-ct
+instruction: !include ../prompts/checker.md
+include_contents: none
+output_key: check_line
+tools:
+  - submit_patch
+skills:
+  - skills/dec3
+generate_content_config: !include ../configs/sampling_short.yaml

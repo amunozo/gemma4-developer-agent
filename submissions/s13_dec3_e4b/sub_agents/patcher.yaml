@@ -1,0 +1,12 @@
+name: patcher_agent
+description: Shows the saved files with the dec3 show script and fixes the issue with edit_file calls; never submits.
+model: gemma-4-e4b-it-qat-w4a16-ct
+instruction: !include ../prompts/patcher.md
+include_contents: none
+output_key: patch_note
+tools:
+  - edit_file
+  - read_file
+skills:
+  - skills/dec3
+generate_content_config: !include ../configs/sampling_patcher.yaml

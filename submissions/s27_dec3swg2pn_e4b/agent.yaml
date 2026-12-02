@@ -1,0 +1,7 @@
+name: swe_dec3
+description: '+Loc pipeline after "Who Should Own the Loop?": script-ranked localization with one model pick, then up to three edit rounds through edit_file, each gated by a deterministic compile/import check that submits the first applying patch.'
+agent_class: SequentialAgent
+sub_agents:
+  - config_path: sub_agents/locator.yaml
+  - config_path: sub_agents/repair_loop.yaml
+  - config_path: sub_agents/finisher.yaml

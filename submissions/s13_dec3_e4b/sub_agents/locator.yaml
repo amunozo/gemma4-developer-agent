@@ -1,0 +1,10 @@
+name: locator_agent
+description: Ranks candidate files with the dec3 locate script and saves at most two with the pick script; never reads or edits.
+model: gemma-4-e4b-it-qat-w4a16-ct
+instruction: !include ../prompts/locator.md
+include_contents: none
+output_key: loc_files
+tools: []
+skills:
+  - skills/dec3
+generate_content_config: !include ../configs/sampling_short.yaml

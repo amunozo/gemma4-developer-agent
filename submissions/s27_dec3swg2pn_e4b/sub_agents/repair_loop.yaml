@@ -1,0 +1,7 @@
+name: repair_loop
+description: Up to three edit-then-check rounds; the session ends as soon as the checker submits.
+agent_class: LoopAgent
+max_iterations: 3
+sub_agents:
+  - config_path: patcher.yaml
+  - config_path: checker.yaml
